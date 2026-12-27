@@ -37,3 +37,5 @@ Tester expiration réelle, stockage partagé et nettoyage, accessibilité, rédu
 Étudier délai personnalisé, durée de sept jours, quota élargi et effacement local de tout l’historique.
 
 **Critère de sortie** — Justifier les plafonds de conservation et de coût. Vérifier que retirer un lien local et révoquer un dépôt restent des actions distinctes.
+
+**État intermédiaire GD-05** — Démo HTTPS publiée pour données de test. Le quota global et les retraits concurrents sont vérifiés. L’audit, les tests sur téléphone physique, la purge sans trafic et la gestion des abus restent ouverts.

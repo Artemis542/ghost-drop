@@ -45,6 +45,7 @@ const until = (t) =>
     dateStyle: "short",
     timeStyle: "short",
   });
+const hosted = import.meta.env.MODE === "demo";
 const localNote =
   "Local preview · Links work only in this browser with this file.";
 function Select({ label, Icon, options, value, change }) {
@@ -325,6 +326,17 @@ function App() {
           </div>
         </section>
         <section className="panel">
+          {hosted && (
+            <small
+              style={{
+                display: "block",
+                textAlign: "center",
+                marginBottom: "1em",
+              }}
+            >
+              Public demo · Use test data only. Never open untrusted files.
+            </small>
+          )}
           {incoming ? (
             <div className="result">
               <h2>
@@ -604,7 +616,9 @@ function App() {
               <p>
                 {offline
                   ? localNote
-                  : "Prototype · Server restarts erase drops. Use test data only."}
+                  : hosted
+                    ? "Public demo · Encrypted transfers become inaccessible at expiry. Cleanup runs on subsequent requests. Use only test data."
+                    : "Prototype · Server restarts erase drops. Use test data only."}
               </p>
             </>
           ) : dialog === "Ghost Beam" ? (

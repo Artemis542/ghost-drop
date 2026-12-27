@@ -10,3 +10,6 @@ Les sept skills, les documents de continuité et le contrôle documentaire ont �
 
 Révision et lot | objectif | changements | commandes et résultats | contrôles non exécutés | risques | décision et prochaine action. Ajouter une entrée par lot, sans effacer les échecs précédents.
 Contrôle documentaire local réussi avec python3 scripts/check_docs.py.
+
+## Démo publique · Sites v1
+Base GitHub 2c11c00. Activation du Worker avec D1 et R2, avertissement pour données fictives, liens dans les deux README. Publication distincte de Ghost Beam. Tests serveur local et Worker réussis. La page HTTPS anonyme est identique au build. Essai public sur trois retraits simultanés, une réponse 200 et deux 410. Révocation puis refus vérifiés. Deux profils Chromium avec transport HTTPS validé par le magasin système (certificat du réseau Cloud non reconnu directement par Chromium) ont vérifié deux fichiers, le mot de passe et la lecture unique. Aucun test sur téléphone physique ni audit indépendant. Voir GD-05 et le guide de retour arrière.

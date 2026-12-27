@@ -9,5 +9,6 @@ for name,item in json.loads(P('package-lock.json').read_text())['packages'].item
  parts.append(name.split('node_modules/')[-1]+' '+item['version']+'\n'+'\n'.join(f.read_text() for f in docs))
 P('THIRD-PARTY.txt').write_text('\n\n'.join(parts))
 text='\n\n'.join(P(f).read_text() for f in ['NOTICE','Geist-OFL.txt','SpaceGrotesk-OFL.txt','LICENSE','BRANDING.md','THIRD-PARTY.txt'])
-file=P('dist/index.html')
+import sys
+file=P(sys.argv[1] if len(sys.argv)>1 else 'dist/index.html')
 file.write_text(file.read_text().replace('</body>','<template id="licenses">'+html.escape(text)+'</template></body>'))
