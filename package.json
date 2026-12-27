@@ -1,0 +1,27 @@
+{
+  "name": "ghost-drop",
+  "version": "0.1.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test tests/server.test.mjs",
+    "build": "vite build",
+    "start": "node server.mjs"
+  },
+  "keywords": [],
+  "author": "Artemis542",
+  "license": "SEE LICENSE IN LICENSE",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "lucide-react": "^1.96.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.3",
+    "vite": "^7.3.8",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
